@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; background: #111; color: #fff; min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-user-select: none; user-select: none;
+  -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+}
+[hidden] { display: none !important; }
+#gate { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+#gateForm { width: 100%; max-width: 380px; }
+#gateForm h1 { font-size: 22px; margin: 0 0 8px; }
+#gateForm p { color: #999; font-size: 14px; line-height: 1.5; margin: 0 0 16px; }
+#gateForm input {
+  width: 100%; padding: 14px; font-size: 16px; border-radius: 10px;
+  border: 1px solid #3a3a3c; background: #1c1c1e; color: #fff; margin-bottom: 10px;
+  -webkit-user-select: text; user-select: text;
+}
+#gateForm button, #bar button {
+  border: 0; border-radius: 10px; font-weight: 600; cursor: pointer; color: #fff; background: #0a84ff;
+}
+#gateForm button { width: 100%; padding: 14px; font-size: 16px; }
+#err { color: #ff6b6b; font-size: 14px; margin-top: 10px; min-height: 20px; }
+#bar {
+  position: fixed; top: 0; left: 0; right: 0; height: 52px; z-index: 20; display: flex;
+  align-items: center; gap: 8px; padding: 0 12px; background: rgba(28,28,30,.96); border-bottom: 1px solid #2c2c2e;
+}
+#bar span { flex: 1; font-size: 14px; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#bar button { width: 40px; height: 34px; background: #2c2c2e; font-size: 16px; }
+#viewer { padding: 68px 8px 40px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+#viewer canvas {
+  display: block; max-width: 100%; height: auto; background: #fff;
+  box-shadow: 0 3px 16px rgba(0,0,0,.6); pointer-events: none;
+}
+#viewer.blur { filter: blur(24px); }
+#cover {
+  position: fixed; inset: 0; z-index: 30; background: #111; display: flex;
+  align-items: center; justify-content: center; text-align: center; padding: 30px; color: #aaa;
+}
+#printmsg { display: none; }
+@media print {
+  body > * { display: none !important; }
+  body > #printmsg { display: block !important; color: #000; background: #fff; padding: 40px; }
+  html, body { background: #fff; }
+}

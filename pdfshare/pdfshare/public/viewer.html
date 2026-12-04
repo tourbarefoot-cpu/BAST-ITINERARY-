@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Protected document</title>
+<link rel="stylesheet" href="/viewer.css">
+</head>
+<body>
+<div id="gate">
+  <form id="gateForm">
+    <h1>🔒 Protected document</h1>
+    <p>Enter your name or email to view. It is stamped on every page and recorded.</p>
+    <input id="who" type="text" maxlength="60" placeholder="Your name or email" autocomplete="name" required>
+    <button type="submit">View document</button>
+    <div id="err"></div>
+  </form>
+</div>
+<div id="bar" hidden><span id="ttl"></span><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button></div>
+<div id="viewer"></div>
+<div id="cover" hidden>Paused. Return to this window to continue.</div>
+<div id="printmsg">Printing is disabled for this document.</div>
+<script src="/viewer.js"></script>
+</body>
+</html>

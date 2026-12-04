@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #111; color: #fff; font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+[hidden] { display: none !important; }
+main { max-width: 520px; margin: 0 auto; padding: 28px 18px 60px; }
+h1 { font-size: 22px; margin: 0 0 6px; }
+h2 { font-size: 17px; margin: 34px 0 10px; }
+.sub { color: #999; font-size: 14px; line-height: 1.5; margin: 0 0 18px; }
+label { display: block; font-size: 13px; color: #aaa; margin: 14px 0 6px; }
+input, select {
+  width: 100%; padding: 13px; font-size: 16px; border-radius: 10px;
+  border: 1px solid #3a3a3c; background: #1c1c1e; color: #fff;
+}
+button { width: 100%; margin-top: 16px; padding: 14px; font-size: 16px; font-weight: 600; border: 0; border-radius: 10px; background: #0a84ff; color: #fff; cursor: pointer; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+button.alt { background: #2c2c2e; margin-top: 0; }
+#status { margin-top: 14px; font-size: 14px; color: #aaa; line-height: 1.5; word-break: break-word; }
+#status.bad { color: #ff6b6b; }
+#result { margin-top: 12px; }
+.doc { background: #1c1c1e; border: 1px solid #2c2c2e; border-radius: 12px; padding: 14px; margin-top: 12px; }
+.doc b { display: block; margin-bottom: 4px; word-break: break-word; }
+.doc small { color: #999; display: block; line-height: 1.5; }
+.row { display: flex; gap: 8px; margin-top: 10px; }
+.row button { margin: 0; padding: 10px; font-size: 14px; background: #2c2c2e; }
+.row button.del { background: #3a1d1d; color: #ff8a8a; }
+.log { font-size: 13px; color: #aaa; margin-top: 8px; line-height: 1.5; word-break: break-word; }

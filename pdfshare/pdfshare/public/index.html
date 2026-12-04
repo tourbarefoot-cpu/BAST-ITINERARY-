@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Secure PDF Share</title>
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<main>
+  <h1>🔒 Secure PDF Share</h1>
+  <p class="sub">Upload a PDF, get a view-only link. The PDF file itself is never sent to viewers.</p>
+
+  <label>Admin password</label>
+  <input id="pw" type="password" autocomplete="current-password">
+
+  <label>PDF file</label>
+  <input id="file" type="file" accept="application/pdf">
+
+  <label>Title (optional)</label>
+  <input id="title" type="text" maxlength="120">
+
+  <label>Link expires</label>
+  <select id="exp">
+    <option value="0">Never</option>
+    <option value="1">After 1 day</option>
+    <option value="7" selected>After 7 days</option>
+    <option value="30">After 30 days</option>
+  </select>
+
+  <button id="go">Upload and create link</button>
+  <div id="status"></div>
+  <div id="result" hidden>
+    <input id="link" type="text" readonly>
+    <button id="copy">Copy link</button>
+  </div>
+
+  <h2>Your documents</h2>
+  <button id="refresh" class="alt">Refresh list</button>
+  <div id="list"></div>
+</main>
+<script src="/vendor/pdf.min.js"></script>
+<script src="/admin.js"></script>
+</body>
+</html>
